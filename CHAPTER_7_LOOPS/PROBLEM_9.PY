@@ -9,7 +9,7 @@ for i in range(1,n+1):
         print("*"*n,end="")
     else:
         print("*" ,end="")
-        print(" "*(n-2),end="")
-        print("*",end="")
+        print(" "*(n-2),end="") # n-2 is used to print the spaces in between the stars.
+        print("*",end="") #end="" is used to print the next print statement in the same line.   
     print("")
 
